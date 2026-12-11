@@ -46,7 +46,7 @@ require __DIR__ . '/includes/header.php';
   </div>
 </section>
 
-<section class="section section-brand">
+<section class="section section-quote">
   <div class="container">
     <div class="row g-5 align-items-center">
       <div class="col-lg-6 reveal">
