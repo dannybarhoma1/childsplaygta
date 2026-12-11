@@ -27,7 +27,7 @@ $groups = [
 ?>
 <aside class="admin-side" id="adminSide">
   <a class="side-brand" href="/admin/">
-    <img src="<?= asset('images/favicon.svg') ?>" width="30" height="30" alt="">
+    <img src="<?= asset('images/logo.png') ?>" width="30" height="30" alt="">
     <span>CHILD’S PLAY <small>Admin</small></span>
   </a>
   <nav aria-label="Admin">

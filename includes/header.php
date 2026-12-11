@@ -24,7 +24,7 @@ $pixelId = preg_replace('/[^0-9]/', '', setting('meta_pixel_id'));
 <meta name="description" content="<?= e($desc) ?>">
 <link rel="canonical" href="<?= e($canonical) ?>">
 <?php if (!empty($page['noindex'])): ?><meta name="robots" content="noindex, nofollow"><?php endif; ?>
-<meta name="theme-color" content="#F37021">
+<meta name="theme-color" content="#EE6A3F">
 <?php if ($gsv = preg_replace('/[^A-Za-z0-9_\-]/', '', setting('google_site_verification'))): ?><meta name="google-site-verification" content="<?= e($gsv) ?>"><?php endif; ?>
 <?php if ($bsv = preg_replace('/[^A-Za-z0-9_\-]/', '', setting('bing_site_verification'))): ?><meta name="msvalidate.01" content="<?= e($bsv) ?>"><?php endif; ?>
 
@@ -37,7 +37,8 @@ $pixelId = preg_replace('/[^0-9]/', '', setting('meta_pixel_id'));
 <meta property="og:locale" content="en_CA">
 <meta name="twitter:card" content="summary_large_image">
 
-<link rel="icon" href="<?= asset('images/favicon.svg') ?>" type="image/svg+xml">
+<link rel="icon" href="<?= asset('images/favicon.png') ?>" type="image/png">
+<link rel="apple-touch-icon" href="<?= asset('images/apple-touch-icon.png') ?>">
 <link href="<?= asset('vendor/fonts.css') ?>" rel="stylesheet">
 <link href="<?= asset('vendor/bootstrap.min.css') ?>" rel="stylesheet">
 <link href="<?= asset('css/site.css') ?>" rel="stylesheet">

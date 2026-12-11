@@ -1,5 +1,5 @@
 /* Child's Play GTA admin */
-:root { --a-black: #101010; --a-emerald: #F37021; --a-ink: #B84A0C; --a-line: #e7e7e7; --a-bg: #f4f5f4; --bs-body-font-family: "Inter", system-ui, sans-serif; --bs-link-color-rgb: 184,74,12; }
+:root { --a-black: #101010; --a-emerald: #D4552C; --a-ink: #B4441C; --a-line: #e7e7e7; --a-bg: #f4f5f4; --bs-body-font-family: "Inter", system-ui, sans-serif; --bs-link-color-rgb: 180,68,28; }
 body.admin { background: var(--a-bg); font-size: .94rem; color: #222; }
 .admin-shell { display: flex; min-height: 100vh; }
 .admin-side { width: 240px; flex-shrink: 0; background: var(--a-black); color: #fff; display: flex; flex-direction: column; padding: 1.1rem .75rem; position: sticky; top: 0; height: 100vh; overflow-y: auto; z-index: 1040; }
@@ -8,7 +8,7 @@ body.admin { background: var(--a-bg); font-size: .94rem; color: #222; }
 .side-group { font-size: .68rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: rgba(255,255,255,.4); padding: 1rem .7rem .35rem; }
 .side-link { display: flex; justify-content: space-between; align-items: center; color: rgba(255,255,255,.75); text-decoration: none; padding: .5rem .7rem; border-radius: 6px; font-weight: 500; }
 .side-link:hover { background: rgba(255,255,255,.06); color: #fff; }
-.side-link.active { background: rgba(243,112,33,.22); color: #fff; box-shadow: inset 3px 0 0 var(--a-emerald); }
+.side-link.active { background: rgba(238,106,63,.22); color: #fff; box-shadow: inset 3px 0 0 var(--a-emerald); }
 .side-badge { background: var(--a-emerald); color: #fff; font-size: .7rem; font-weight: 700; border-radius: 999px; padding: .1rem .45rem; }
 .admin-main { flex: 1; min-width: 0; display: flex; flex-direction: column; }
 .admin-top { display: flex; align-items: center; gap: .75rem; background: #fff; border-bottom: 1px solid var(--a-line); padding: .7rem 1.5rem; position: sticky; top: 0; z-index: 1020; }
@@ -41,12 +41,12 @@ body.admin { background: var(--a-bg); font-size: .94rem; color: #222; }
 .st-new { background: #e0f2ff; color: #0b5394; }
 .st-contacted, .st-interested { background: #fff4d6; color: #7a5600; }
 .st-trial_invited, .st-trial_booked, .st-trial_attended, .st-registration_pending { background: #efe6ff; color: #5b2e9e; }
-.st-registered { background: rgba(243,112,33,.22); color: var(--a-ink); }
+.st-registered { background: rgba(238,106,63,.22); color: var(--a-ink); }
 .st-not_interested { background: #f1f1f1; color: #777; }
 .st-future_program { background: #e9f7f1; color: #2b6b54; }
 .dup-flag { background: #ffe5e5; color: #a12020; font-size: .7rem; font-weight: 700; border-radius: 999px; padding: .15rem .45rem; }
 .btn-brand { background: var(--a-emerald); border-color: var(--a-emerald); color: #fff; font-weight: 600; }
-.btn-brand:hover, .btn-brand:focus { background: #D95E12; border-color: #D95E12; color: #fff; }
+.btn-brand:hover, .btn-brand:focus { background: #BA4722; border-color: #BA4722; color: #fff; }
 .btn-brand:hover { background: #00c27c; border-color: #00c27c; color: #101010; }
 .form-label { font-weight: 600; font-size: .86rem; }
 .form-text { font-size: .8rem; }

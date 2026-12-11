@@ -16,7 +16,7 @@ $page = [
         '@type' => 'Organization',
         'name' => setting('site_name', 'Child’s Play GTA'),
         'url' => abs_url(),
-        'logo' => abs_url('assets/images/favicon.svg'),
+        'logo' => abs_url('assets/images/logo.png'),
         'areaServed' => ['@type' => 'Place', 'name' => 'Greater Toronto Area, Ontario'],
         'slogan' => setting('site_tagline'),
     ],
@@ -27,6 +27,9 @@ require __DIR__ . '/includes/header.php';
 <!-- ============ HERO ============ -->
 <section class="hero" aria-labelledby="heroTitle">
   <?php require __DIR__ . '/includes/shapes.php'; ?>
+  <?php if (is_file(APP_ROOT . '/assets/images/logo.png')): ?>
+    <img class="hero-logo d-none d-lg-block" src="<?= asset('images/logo.png') ?>" alt="" width="254" height="254">
+  <?php endif; ?>
   <div class="container position-relative">
     <?php if (t_raw('home.hero_badge') !== ''): ?>
       <div class="status-pill"><span class="dot" aria-hidden="true"></span> <?= t('home.hero_badge') ?></div>

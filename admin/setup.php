@@ -38,7 +38,7 @@ $admin = ['title' => 'Setup'];
 require APP_ROOT . '/includes/admin_header.php';
 ?>
 <div class="auth-card">
-  <div class="auth-brand"><img src="<?= asset('images/favicon.svg') ?>" width="34" height="34" alt="">CHILD’S PLAY GTA</div>
+  <div class="auth-brand"><img src="<?= asset('images/logo.png') ?>" width="34" height="34" alt="">CHILD’S PLAY GTA</div>
   <h2 class="h5 mb-1">Create the owner account</h2>
   <p class="text-muted small">One-time setup. This page disables itself once an account exists.</p>
   <?php if ($error): ?><div class="alert alert-danger py-2"><?= e($error) ?></div><?php endif; ?>

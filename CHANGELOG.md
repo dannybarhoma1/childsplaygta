@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 — 2026-12-11
+- Real logo added (header, footer, homepage hero, admin, favicon, Apple touch icon, social share image).
+- Palette re-sampled from the logo: orange #EE6A3F, grey #B9B3B5; deeper #D4552C for buttons and orange panels so white text stays readable.
+
 ## 1.0.0 — 2026-12-11
 - Initial Child's Play GTA build, forked from the Serlanos codebase.
 - Orange-and-white theme, Fredoka display font (self-hosted), temporary smiley wordmark (auto-replaced by `assets/images/logo.png|svg`).

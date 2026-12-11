@@ -12,7 +12,7 @@ header('Cache-Control: no-store');
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title><?= e(($admin['title'] ?? 'Admin') . ' · ' . setting('site_name', 'Child’s Play GTA') . ' Admin') ?></title>
-<link rel="icon" href="<?= asset('images/favicon.svg') ?>" type="image/svg+xml">
+<link rel="icon" href="<?= asset('images/favicon.png') ?>" type="image/png">
 <link href="<?= asset('vendor/fonts.css') ?>" rel="stylesheet">
 <link href="<?= asset('vendor/bootstrap.min.css') ?>" rel="stylesheet">
 <link href="<?= asset('css/admin.css') ?>" rel="stylesheet">

@@ -23,7 +23,7 @@ and the wider GTA. Instagram: @childsplaygta. Before this site, registration ran
 |---|---|
 | Public site, editable text, programs, FAQ, registration form + waiver, contact form | Done |
 | Admin: registrations, messages, programs, website text, FAQ, settings, users | Done |
-| Real logo and exact brand orange | Pending: temporary smiley wordmark, orange `#F37021` (change `--c-orange` in `assets/css/site.css`) |
+| Logo and brand colours | Done: `assets/images/logo.png` (cut from a 150px Instagram image; swap in a high-res file when available). Orange `#EE6A3F` and grey `#B9B3B5` sampled from the logo; buttons use `#D4552C` for readable white text |
 | Price, schedule and start date for each program | Pending: entered by the owner in Admin → Programs |
 | Online payments | Not built. Registration confirms the spot, and payment is arranged directly. |
 | Legal review of waiver, privacy and terms | Recommended. The text is editable in Admin → Website text. |

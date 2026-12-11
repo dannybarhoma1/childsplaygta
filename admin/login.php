@@ -23,7 +23,7 @@ $admin = ['title' => 'Sign in'];
 require APP_ROOT . '/includes/admin_header.php';
 ?>
 <div class="auth-card">
-  <div class="auth-brand"><img src="<?= asset('images/favicon.svg') ?>" width="34" height="34" alt="">CHILD’S PLAY GTA</div>
+  <div class="auth-brand"><img src="<?= asset('images/logo.png') ?>" width="34" height="34" alt="">CHILD’S PLAY GTA</div>
   <?php if ($error): ?><div class="alert alert-danger py-2" role="alert"><?= e($error) ?></div><?php endif; ?>
   <form method="post">
     <?= csrf_field() ?>

@@ -40,7 +40,7 @@ Repository **variable** `BASE_URL`: the live address, e.g. `https://childsplaygt
 3. Add the secrets and `BASE_URL` above, then push or re-run the deploy workflow.
 4. Visit `/admin/setup`, enter the setup key, and create the owner account (Coach Fady). Add more users under **Users**.
 5. In **Settings**, set the registration-alert email and a “From” address on the domain.
-6. Optional: upload the real logo as `assets/images/logo.png` (or `.svg`). It replaces the temporary wordmark automatically.
+6. Optional: replace `assets/images/logo.png` with a higher-resolution copy of the logo (it's used in the header, homepage, admin and footer).
 7. Once SSL is active, uncomment the HTTPS redirect in `.htaccess`.
 
 ## Local development
