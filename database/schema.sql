@@ -1,6 +1,8 @@
 -- =====================================================================
--- CHILD'S PLAY GTA — Database schema
--- MySQL 5.7+ / MariaDB 10.2+  ·  utf8mb4  ·  InnoDB
+-- CHILD'S PLAY GTA - Database schema
+-- This file is plain ASCII: accented and curly characters are written as UTF-8 hex
+-- (e.g. _utf8mb4 X'E28099' is a curly apostrophe) so phpMyAdmin imports it correctly whatever charset it uses.
+-- MySQL 5.7+ / MariaDB 10.2+ / utf8mb4 / InnoDB
 --
 -- Run this once in phpMyAdmin (Import tab, or paste into the SQL tab)
 -- on an EMPTY database. It creates every Phase 1 table and seeds the
@@ -245,36 +247,36 @@ INSERT INTO roles (slug, name) VALUES
   ('staff', 'Staff');
 
 -- Starting programs (from the Instagram bio and the Fall 2026 registration form).
--- Price and schedule are stored hidden until entered and published in Admin → Programs.
+-- Price and schedule are stored hidden until entered and published in Admin > Programs.
 INSERT INTO programs
   (slug, name, tagline, description, objectives, min_age, max_age, age_group, skill_level,
    session_minutes, num_sessions, frequency, max_capacity, price_cents, price_published,
    location_text, registration_status, is_future, is_visible, sort_order)
 VALUES
-  ('intro-basketball-3-5', 'Intro to Basketball: Ages 3–5', 'Little hoopers start here.',
+  ('intro-basketball-3-5', CONCAT('Intro to Basketball: Ages 3', _utf8mb4 X'E28093', '5'), 'Little hoopers start here.',
    'A playful first step into basketball for our youngest players. Kids build coordination, listening skills and confidence through simple ball skills and fun games.',
    'Dribbling basics\nPassing and catching\nShooting at a kid-sized target\nBalance and coordination\nTaking turns and following instructions\nFun basketball games',
    3, 5, '3-5', 'Beginners, no experience needed', NULL, 8, 'Once per week', NULL, NULL, 0,
    'Milton, ON (near Ontario St. & Steeles Ave.)', 'open', 0, 1, 1),
-  ('intro-basketball-6-8', 'Intro to Basketball: Ages 6–8', 'Real skills, real fun.',
+  ('intro-basketball-6-8', CONCAT('Intro to Basketball: Ages 6', _utf8mb4 X'E28093', '8'), 'Real skills, real fun.',
    'Beginner basketball for kids ready to learn the fundamentals. Players work on dribbling, passing and shooting, then put it all together in small games.',
    'Ball handling with both hands\nChest and bounce passes\nShooting form\nFootwork and movement\nTeamwork and sportsmanship\nSmall-sided games',
    6, 8, '6-8', 'Beginners, no experience needed', NULL, 8, 'Once per week', NULL, NULL, 0,
    'Milton, ON (near Ontario St. & Steeles Ave.)', 'open', 0, 1, 2);
 
 INSERT INTO faqs (question, answer, is_pending, is_published, sort_order) VALUES
-  ('What ages do you work with?', 'Our Intro to Basketball programs have two groups: ages 3–5 and ages 6–8.', 0, 1, 1),
+  ('What ages do you work with?', CONCAT('Our Intro to Basketball programs have two groups: ages 3', _utf8mb4 X'E28093', '5 and ages 6', _utf8mb4 X'E28093', '8.'), 0, 1, 1),
   ('Does my child need basketball experience?', 'No. The programs are designed for beginners, and Coach Fady adjusts activities so every child can take part.', 0, 1, 2),
   ('Where are programs held?', 'In Milton, Ontario, near Ontario St. and Steeles Ave. Full location details are sent once you register.', 0, 1, 3),
   ('How long is the program?', 'Each program runs for 8 weeks.', 0, 1, 4),
   ('What should my child bring?', 'Comfortable athletic clothes, running shoes and a water bottle.', 0, 1, 5),
   ('What is the refund policy?', 'Refunds are available only before the program starts. No refunds are given once it has begun. Sessions missed for personal reasons are not refunded.', 0, 1, 6),
   ('What happens if a session is cancelled?', 'Sessions cancelled because of emergencies, weather or facility issues will be rescheduled when possible.', 0, 1, 7),
-  ('Will my child be photographed?', 'Photos and videos may be shared on our social media. If you’d prefer your child not be posted, choose that option in the waiver when you register.', 0, 1, 8);
+  ('Will my child be photographed?', CONCAT('Photos and videos may be shared on our social media. If you', _utf8mb4 X'E28099', 'd prefer your child not be posted, choose that option in the waiver when you register.'), 0, 1, 8);
 
 INSERT INTO settings (setting_key, setting_value) VALUES
   ('site_mode', 'active'),
-  ('site_name', 'Child’s Play GTA'),
+  ('site_name', CONCAT('Child', _utf8mb4 X'E28099', 's Play GTA')),
   ('site_tagline', 'Intro to Basketball for little hoopers.'),
   ('age_groups', '3-5, 6-8'),
   ('contact_email', ''),
@@ -288,7 +290,7 @@ INSERT INTO settings (setting_key, setting_value) VALUES
   ('announcement_link', ''),
   ('admin_notify_email', ''),
   ('mail_from_email', ''),
-  ('mail_from_name', 'Child’s Play GTA'),
+  ('mail_from_name', CONCAT('Child', _utf8mb4 X'E28099', 's Play GTA')),
   ('ga_measurement_id', ''),
   ('meta_pixel_id', ''),
   ('google_site_verification', ''),
