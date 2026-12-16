@@ -15,7 +15,7 @@ and the wider GTA. Instagram: @childsplaygta. Before this site, registration ran
   (`leads.waiver_text`) with a timestamp. The admin flags “No social” and health notes in the registrations list.
 - **Child data.** The form collects the child's first name and birth year, an emergency contact, and optional health notes,
   because the program and waiver need them. No full date of birth is collected.
-- **Web root = the `/childsplaygta/` FTP folder.** Private code lives in `includes/`, `storage/` and `database/`, blocked by `.htaccess`.
+- **Web root = the `/childsplay/` FTP folder.** Private code lives in `includes/`, `storage/` and `database/`, blocked by `.htaccess`.
 - **Secrets never in Git.** `includes/config.local.php` is generated on deploy from GitHub secrets.
 
 ## Status

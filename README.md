@@ -21,7 +21,7 @@ To add new editable text, add a key to `content_registry()` and print it with `t
 Every push to `main` runs `.github/workflows/deploy-to-netfirms.yml`, which:
 1. writes `includes/config.local.php` from GitHub secrets (never committed),
 2. lints all PHP,
-3. uploads changed files by FTP to the folder in `.deploy/server-dir` (`/childsplaygta/`).
+3. uploads changed files by FTP to the folder in `.deploy/server-dir` (`/childsplay/`).
 
 Until the FTP secrets are added, the workflow lints and then skips the upload.
 
@@ -36,7 +36,7 @@ Repository **variable** `BASE_URL`: the live address, e.g. `https://childsplaygt
 
 ## First-time setup
 1. In Netfirms, create a MySQL database and user, then import `database/schema.sql` in phpMyAdmin.
-2. Point the domain at the `/childsplaygta/` folder (or change `.deploy/server-dir`).
+2. Point the domain at the `/childsplay/` folder (or change `.deploy/server-dir`).
 3. Add the secrets and `BASE_URL` above, then push or re-run the deploy workflow.
 4. Visit `/admin/setup`, enter the setup key, and create the owner account (Coach Fady). Add more users under **Users**.
 5. In **Settings**, set the registration-alert email and a “From” address on the domain.
