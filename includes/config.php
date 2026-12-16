@@ -16,7 +16,7 @@ $GLOBALS['__config'] = [
     'db_pass'   => '',
     'db_port'   => 3306,
     'setup_key' => '',
-    'base_url'  => 'https://childsplaygta.ca',
+    'base_url'  => 'https://childsplaysports.com',
     'debug'     => false,
 ];
 

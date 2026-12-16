@@ -91,7 +91,7 @@ require APP_ROOT . '/includes/admin_header.php';
 
     <div class="card mb-3"><div class="card-header">Email</div><div class="card-body row g-3">
       <?= $field('admin_notify_email', 'Send new-lead alerts to', 'Leave blank to turn alerts off.', 'email', 'col-12') ?>
-      <?= $field('mail_from_email', '“From” address', 'Use an address on your domain, e.g. hello@childsplaygta.ca, so emails aren’t flagged as spam.', 'email') ?>
+      <?= $field('mail_from_email', '“From” address', 'Use an address on your domain, e.g. hello@childsplaysports.com, so emails aren’t flagged as spam.', 'email') ?>
       <?= $field('mail_from_name', '“From” name') ?>
     </div></div>
 

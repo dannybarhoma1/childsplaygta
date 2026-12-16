@@ -32,7 +32,7 @@ Until the FTP secrets are added, the workflow lints and then skips the upload.
 | `DB_HOST`, `DB_NAME`, `DB_USER`, `DB_PASS` | MySQL connection |
 | `SETUP_KEY` | One-time key to create the first admin at `/admin/setup` |
 
-Repository **variable** `BASE_URL`: the live address, e.g. `https://childsplaygta.ca` (used for canonical links, sitemap and emails).
+Live address: `https://childsplaysports.com`, the default in `includes/config.php` and the deploy workflow. A repository **variable** `BASE_URL` overrides it if set (used for canonical links, sitemap and emails).
 
 ## First-time setup
 1. In Netfirms, create a MySQL database and user, then import `database/schema.sql` in phpMyAdmin.
