@@ -17,12 +17,22 @@ require __DIR__ . '/includes/header.php';
   </div>
 </section>
 
-<section class="section">
+<section class="section section-coach">
   <div class="container">
-    <div class="row g-5">
+    <div class="row g-5 align-items-center">
       <div class="col-lg-6 reveal">
         <span class="eyebrow"><?= t('about.s1_eyebrow') ?></span>
         <h2><?= t('about.s1_title') ?></h2>
+        <?php if (is_file(APP_ROOT . '/assets/images/coach-fady-900.jpg')): ?>
+          <figure class="coach-photo mt-4 mb-0">
+            <picture>
+              <source type="image/webp" srcset="<?= asset('images/coach-fady-600.webp') ?> 600w, <?= asset('images/coach-fady-900.webp') ?> 900w" sizes="(min-width: 992px) 460px, 100vw">
+              <img src="<?= asset('images/coach-fady-900.jpg') ?>" srcset="<?= asset('images/coach-fady-600.jpg') ?> 600w, <?= asset('images/coach-fady-900.jpg') ?> 900w" sizes="(min-width: 992px) 460px, 100vw"
+                   width="900" height="1125" alt="Coach Fady Youwakim running a session with a group of young kids" loading="lazy">
+            </picture>
+            <span class="coach-tag"><?= t('about.photo_tag') ?></span>
+          </figure>
+        <?php endif; ?>
       </div>
       <div class="col-lg-6 reveal">
         <p class="lead"><?= tp('about.s1_lead') ?></p>

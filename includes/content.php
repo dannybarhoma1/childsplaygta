@@ -101,6 +101,7 @@ function content_registry(): array
             'about.s1_eyebrow'  => ['Section 1: small label', 'text', 'Meet the coach'],
             'about.s1_title'    => ['Section 1: heading', 'text', 'Coach Fady Youwakim.'],
             'about.s1_lead'     => ['Section 1: large paragraph', 'textarea', 'Child’s Play GTA is led by Coach Fady Youwakim, who runs Intro to Basketball programs for kids aged 3–5 and 6–8.'],
+            'about.photo_tag'   => ['Coach photo: label on the photo', 'text', 'Head Coach'],
             'about.s1_text'     => ['Section 1: paragraph', 'textarea', 'Sessions are designed for young beginners: simple skills, lots of games and plenty of encouragement, so kids leave every class excited to come back.'],
             'about.values_eyebrow' => ['Values: small label', 'text', 'What we believe'],
             'about.values_title'   => ['Values: heading', 'text', 'What families can expect.'],
