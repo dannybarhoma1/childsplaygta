@@ -27,18 +27,33 @@ require __DIR__ . '/includes/header.php';
 <!-- ============ HERO ============ -->
 <section class="hero" aria-labelledby="heroTitle">
   <?php require __DIR__ . '/includes/shapes.php'; ?>
-  <?php if (is_file(APP_ROOT . '/assets/images/logo.png')): ?>
-    <img class="hero-logo d-none d-lg-block" src="<?= asset('images/logo.png') ?>" alt="" width="254" height="254">
-  <?php endif; ?>
   <div class="container position-relative">
-    <?php if (t_raw('home.hero_badge') !== ''): ?>
-      <div class="status-pill"><span class="dot" aria-hidden="true"></span> <?= t('home.hero_badge') ?></div>
-    <?php endif; ?>
-    <h1 id="heroTitle"><?= t('home.hero_title') ?> <span class="accent"><?= t('home.hero_accent') ?></span></h1>
-    <p class="lead mt-4"><?= tp('home.hero_text') ?></p>
-    <div class="d-flex flex-wrap gap-3 mt-4 pt-2">
-      <a class="btn btn-brand btn-lg" href="<?= e($cta['href']) ?>" data-track="cta_click" data-track-label="hero"><?= e($cta['label']) ?> <span class="arrow" aria-hidden="true">→</span></a>
-      <a class="btn btn-outline-brand btn-lg" href="<?= e($cta2['href']) ?>"><?= e($cta2['label']) ?></a>
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-6">
+        <?php if (t_raw('home.hero_badge') !== ''): ?>
+          <div class="status-pill"><span class="dot" aria-hidden="true"></span> <?= t('home.hero_badge') ?></div>
+        <?php endif; ?>
+        <h1 id="heroTitle"><?= t('home.hero_title') ?> <span class="accent"><?= t('home.hero_accent') ?></span></h1>
+        <p class="lead mt-4"><?= tp('home.hero_text') ?></p>
+        <div class="d-flex flex-wrap gap-3 mt-4 pt-2">
+          <a class="btn btn-brand btn-lg" href="<?= e($cta['href']) ?>" data-track="cta_click" data-track-label="hero"><?= e($cta['label']) ?> <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn-outline-brand btn-lg" href="<?= e($cta2['href']) ?>"><?= e($cta2['label']) ?></a>
+        </div>
+      </div>
+      <?php if (is_file(APP_ROOT . '/assets/images/hero-kids-1200.jpg')): ?>
+      <div class="col-lg-6">
+        <figure class="hero-photo mb-0">
+          <picture>
+            <source type="image/webp" srcset="<?= asset('images/hero-kids-700.webp') ?> 700w, <?= asset('images/hero-kids-1200.webp') ?> 1200w" sizes="(min-width: 992px) 50vw, 100vw">
+            <img src="<?= asset('images/hero-kids-1200.jpg') ?>" srcset="<?= asset('images/hero-kids-700.jpg') ?> 700w, <?= asset('images/hero-kids-1200.jpg') ?> 1200w" sizes="(min-width: 992px) 50vw, 100vw"
+                 width="1200" height="747" alt="Young kids lining up on an indoor basketball court with their coach" fetchpriority="high">
+          </picture>
+          <?php if (is_file(APP_ROOT . '/assets/images/logo.png')): ?>
+            <img class="hero-photo-badge" src="<?= asset('images/logo.png') ?>" alt="" width="254" height="254">
+          <?php endif; ?>
+        </figure>
+      </div>
+      <?php endif; ?>
     </div>
 
     <div class="row stat-strip g-4">
