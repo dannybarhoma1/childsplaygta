@@ -1,4 +1,4 @@
-# Child's Play GTA — Apache rules
+# Child's Play GTA — Apache rules (v2: explicit clean-URL rules)
 Options -Indexes
 DirectoryIndex index.php
 ServerSignature Off
@@ -24,9 +24,13 @@ ServerSignature Off
   RewriteRule ^robots\.txt$ robots.php [L]
 
   # Clean URLs: /programs -> programs.php
+  # Explicit list first: works even where the server can't resolve file paths for -f checks
+  RewriteRule ^(about|contact|faq|join|privacy|programs|terms)/?$ $1.php [L,QSA]
+  RewriteRule ^admin/(account|content|faqs|lead_view|leads|leads_export|login|logout|messages|program_edit|programs|settings|setup|users)/?$ admin/$1.php [L,QSA]
+  # Fallback for any other page added later
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteCond %{REQUEST_FILENAME}.php -f
-  RewriteRule ^(.+?)/?$ $1.php [L]
+  RewriteRule ^(.+?)/?$ $1.php [L,QSA]
 
   # Redirect /page.php to /page (GET only)
   RewriteCond %{REQUEST_METHOD} =GET
